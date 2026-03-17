@@ -352,18 +352,4 @@ attack flows, threat actor campaigns, CVE identifiers, malware samples, and IOCs
 
 [![GitHub](https://img.shields.io/badge/GitHub-brerabin-181717?style=flat&logo=github)](https://github.com/brerabin)
 
----
-
-## 📄 License
-
-```
-MIT License
----
-
-<div align="center">
-
-**Built with 🛡️ by Brerabin**
-
-*"The best defense is understanding the offense."*
-
 </div>
